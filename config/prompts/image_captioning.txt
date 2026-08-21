@@ -1,0 +1,4 @@
+# Image Captioning Prompt
+# TODO: Add prompt template
+
+Describe the image in detail, focusing on technical content and key information.

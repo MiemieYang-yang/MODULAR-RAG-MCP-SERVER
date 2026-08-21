@@ -1,0 +1,4 @@
+# Rerank Prompt
+# TODO: Add prompt template
+
+Given the query and candidate passages, rank them by relevance.

@@ -1,0 +1,6 @@
+# Chunk Refinement Prompt
+# TODO: Add prompt template
+
+Refine the following text to improve clarity and remove noise while preserving key information:
+
+{text}
